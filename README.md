@@ -2,14 +2,14 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.png">
-  <img src="assets/logo.png" alt="AI 产品开发工具包" width="180">
+  <img src="assets/logo.png" alt="SparkFlight 灵感起飞 · 星芒与纸飞机标志" width="180">
 </picture>
 
-# AI 产品从想法到上线 · 开发工具包
+# SparkFlight · 灵感起飞
 
-**不懂代码，也能做出并上线一个 AI 产品**
+**面向非技术产品经理的 AI 产品开发工具包**
 
-你只管想清楚要做什么；写代码、跑测试、做界面、部署上线，交给编码 AI。
+从一个想法或一份 PRD 开始，用 Claude Code、Codex 或 Pi 逐步完成开发、测试和上线。
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 ![面向人群](https://img.shields.io/badge/面向-非技术产品经理-green.svg)
@@ -17,7 +17,7 @@
 ![工具](https://img.shields.io/badge/工具-Claude_Code_%7C_Codex_%7C_Pi-black.svg)
 ![语言](https://img.shields.io/badge/文档-中文-red.svg)
 
-[快速开始](#-快速开始) · [六个阶段](#-六个阶段ai-做什么你做什么) · [怎么知道 AI 没糊弄](#-怎么知道-ai-没糊弄) · [技术规范插件](#-技术规范插件可选) · [详细操作手册](./开始看这里.md)
+[下载 ZIP](https://github.com/Xiamuxuxu/sparkflight/archive/refs/heads/main.zip) · [快速开始](#-快速开始) · [六个阶段](#-六个阶段ai-做什么你做什么) · [怎么知道 AI 没糊弄](#-怎么知道-ai-没糊弄) · [技术规范插件](#-技术规范插件可选) · [详细操作手册](./开始看这里.md)
 
 </div>
 
@@ -25,7 +25,7 @@
 
 ## ✨ 这是什么
 
-一个装着"规则"的空项目文件夹：一张 AI 规则卡、三份技术手册、一个自检脚本、一个把关阶段的流程管家。
+[SparkFlight](https://github.com/Xiamuxuxu/sparkflight) 把 AI 规则卡、三份技术手册、自检脚本和分阶段的验收流程放在同一个项目文件夹里。
 
 你用编码 AI 工具打开它，贴一句启动句。AI 就按规则卡扮演你的技术合伙人：先帮你把需求问清楚，再按阶段写代码、做界面、部署上线，每个阶段交证据给你核对。你只做业务判断和少数必须本人做的事（申请 Key、实名认证、确认花钱）。
 
@@ -39,7 +39,9 @@
 
 ## 📚 这个项目在学习路线里的位置
 
-学习路线是一门课程加两个项目：课程《Learn Claude Code》学判断（要不要 Agent、用哪些组件），**Agent 工坊项目**把点子推成 PRD 和方案，**Idea to Launch 项目**（就是这个工具包）把 PRD 做成上线的产品。从工坊过来的同学，把 `out/<产品名>/` 下的 `PRD.md` 和 `方案.md` 一起放进 `projects/<产品名>/docs/PRD/`，AI 在阶段 1 写《技术适配声明》时会逐项对照方案里的组件选型，写明采纳还是不采纳。没学过课程、没做过工坊、只有一个想法，也可以直接从这里开始。
+课程《Learn Claude Code》帮你判断是否需要 Agent、该用哪些组件。**Agent 工坊**把点子整理成 PRD 和方案，**SparkFlight** 帮你把 PRD 做成可以上线的产品。
+
+从工坊过来的同学，把 `out/<产品名>/` 下的 `PRD.md` 和 `方案.md` 一起放进 `projects/<产品名>/docs/PRD/`，AI 在阶段 1 写《技术适配声明》时会逐项对照方案里的组件选型，写明采纳还是不采纳。没学过课程、没做过工坊、只有一个想法，也可以直接从这里开始。
 
 工坊的 Claude Code 插件（`agent-prd`、`agent-builder`）负责"想清楚、做出来"；本工具包里的两份技术手册也提供了插件版（见[技术规范插件](#-技术规范插件可选)），负责"用什么栈、守什么底线、怎么验收"，两者可以一起装。
 
@@ -62,9 +64,9 @@
 
 ## 🚀 快速开始
 
-**1. 下载这个工具包**
+**1. 下载 SparkFlight**
 
-点本页右上方绿色的 **Code** 按钮 → **Download ZIP**，解压到电脑上。解压后的文件夹就是你的产品项目，里面的文件不要改。
+[下载 SparkFlight 压缩包](https://github.com/Xiamuxuxu/sparkflight/archive/refs/heads/main.zip)，解压后打开 `sparkflight-main` 文件夹。也可以在[项目主页](https://github.com/Xiamuxuxu/sparkflight)点击 **Code → Download ZIP**。
 
 **2. 装一个编码 AI 工具**
 
@@ -142,23 +144,22 @@
 
 ## 🧩 技术规范插件（可选）
 
-通用技术栈手册和前端技术栈手册剥离了工具包流程，做成两个 Claude Code 技能，打包成 `idea-to-launch` 插件。**在工具包之外的任何 AI 产品项目里都能用**；用这个工具包开工不需要装它。
+SparkFlight 的技术规范插件包含两个 Claude Code 技能，分别来自通用技术栈手册和前端技术栈手册。你可以在其他 AI 产品项目里单独使用它们。在 SparkFlight 里开发，无需额外安装。
 
 | 技能<img src="assets/spacer.png" width="2500" height="0" align="right"> | 管什么<img src="assets/spacer.png" width="7500" height="0" align="right"> |
 | --- | --- |
 | `agent-tech-stack` | 后端默认技术栈（Python + FastAPI + Pydantic + pytest）、哪些模块按需才引入、十条工程底线、双层验收（mock 测试 + 真实模型冒烟）、技术适配声明与阶段开发文档模板 |
 | `agent-frontend-stack` | Web 前端默认技术栈（Next.js + TypeScript + Tailwind）、Agent 长任务的统一状态、流式输出与断线恢复、API 层与安全、设计与响应式、交付前的浏览器检查 |
 
-在 Claude Code 里安装：
+在 Claude Code 2.1.275 或更高版本的会话中运行以下命令。[查看安装说明](https://code.claude.com/docs/zh-CN/plugins/install)
 
 ```text
-/plugin marketplace add Xiamuxuxu/idea-to-launch-kit
-/plugin install idea-to-launch@idea-to-launch-kit
+/plugin install idea-to-launch --marketplace Xiamuxuxu/sparkflight
 ```
 
 装好后不用记命令：搭 AI 产品后端、写 Agent 界面、评审代码时，Claude 会自动用上。在工具包文件夹里，技能会让位给 `AGENTS.md` 和手册，不另起流程。上线部署手册绑定腾讯云的具体操作，没有做成技能。
 
-试跑结果（三道题，每题用和不用技能各跑一次）：用技能 28 项检查全部通过，不用技能通过 71%。说明、试跑题和手册同步清单见 [plugins/idea-to-launch/README.md](./plugins/idea-to-launch/README.md)。
+试跑结果（三道题，每题用和不用技能各跑一次）：用技能 28 项检查全部通过，不用技能通过 71%。说明、试跑题和手册同步清单见 [SparkFlight 插件说明](./plugins/idea-to-launch/README.md)。
 
 ## 📦 环境要求
 
@@ -175,7 +176,7 @@
 ## 📁 文件夹结构
 
 ```text
-工具包文件夹/
+sparkflight-main/
 ├── README.md                    ← 本文件
 ├── 开始看这里.md                 ← 产品经理操作手册（详细版）
 ├── AGENTS.md                    ← AI 规则卡（每次会话自动生效）
